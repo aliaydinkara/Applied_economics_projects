@@ -8,5 +8,5 @@ The projects cover applied econometrics, machine learning, macroeconomic forecas
 
 - **Structural Transformation Thesis** – Service-led structural transformation in developing economies.
 - **Saudi Nowcasting** – Dynamic factor model and Kalman filter for GDP nowcasting.
-- **Barcelona Rent Prediction** – Machine learning models for neighbourhood-level rent prediction.
+- **Barcelona Rent Affordability** – Panel data for assessing neighborhood-level affordability.
 - **Machine Learning Finance** – Option pricing using supervised machine learning techniques.
