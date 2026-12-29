@@ -1,12 +1,26 @@
 # Applied Economics Projects
 
-This repository contains selected projects completed during my MSc in International Trade, Finance and Development at the Barcelona School of Economics (2025–2026), as well as independent research projects completed since I have finished the masters.
+> [!IMPORTANT]
+> **My research portfolio has been reorganized and expanded.**
+>
+> Visit my [main GitHub profile](https://github.com/aliaydinkara)
+> to explore the latest versions of these projects, alongside
+> my more recent independent research and published work.
 
-The projects cover applied econometrics, machine learning, macroeconomic forecasting, and development economics using R, Python, and MATLAB.
+This repository contains selected projects completed during my MSc in
+International Trade, Finance and Development at the Barcelona School
+of Economics (2025–2026).
+
+The original materials remain available here for reference.
+Updated project pages can be accessed through the links below.
 
 ## Projects
 
-- **BSE Master's Thesis: Structural Transformation** – Service-led structural transformation in developing economies.
-- **Saudi Nowcasting & Forecasting** – Dynamic factor model and Kalman filter for GDP nowcasting.
-- **Barcelona Rent Affordability** – Panel data for assessing neighborhood-level affordability.
-- **Machine Learning for Finance** – Option pricing using supervised machine learning techniques.
+- [Structural Transformation in Africa](https://github.com/aliaydinkara/structural-transformation-africa) – Service-led structural transformation in developing economies.
+- [Saudi GDP Nowcasting & Forecasting](https://github.com/aliaydinkara/saudi-gdp-nowcasting-forecasting) – Dynamic factor modelling and mixed-frequency macroeconomic data.
+- [Barcelona Housing Affordability](https://github.com/aliaydinkara/barcelona-rent-affordability) – Urban economics, housing affordability and spatial inequality.
+- [Machine Learning for Option Pricing](https://github.com/aliaydinkara/machine-learning-option-pricing) – Applications of machine learning to financial pricing.
+
+## Complete research portfolio
+
+[Explore all my research projects on GitHub](https://github.com/aliaydinkara)
