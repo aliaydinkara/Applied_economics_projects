@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> An updated presentation of this research, including the revised report, figures, data and code, is available in its dedicated repository.
+>
+> [Visit the updated Barcelona Housing Affordability repository](https://github.com/aliaydinkara/barcelona-rent-affordability)
+
 # Housing Affordability in Barcelona's Neighborhoods
 
 **Ali Aydin Karamustafa | December 2026**
